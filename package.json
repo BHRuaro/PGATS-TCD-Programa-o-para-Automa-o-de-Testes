@@ -1,0 +1,12 @@
+{
+  "name": "servico-de-pagamento",
+  "version": "1.0.0",
+  "description": "Trabalho de conclusão de disciplina - Programação para automação de testes",
+  "main": "src/ServicoDePagamento.js",
+  "scripts": {
+    "test": "mocha test/**/*.test.js"
+  },
+  "devDependencies": {
+    "mocha": "^10.0.0"
+  }
+}
